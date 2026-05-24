@@ -1,0 +1,2526 @@
+{
+  "books": [
+    {
+      "book_id": "B0001",
+      "book_name": "Introduction to Algorithms",
+      "author": "Gabriel Cole",
+      "genre": "Design",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0002",
+      "book_name": "Data Structures and Algorithms",
+      "author": "Nicholas Henry",
+      "genre": "Blockchain",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0003",
+      "book_name": "Clean Code",
+      "author": "Judith Grant",
+      "genre": "Cybersecurity",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0004",
+      "book_name": "The Pragmatic Programmer",
+      "author": "Logan Carroll",
+      "genre": "Journalism",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0005",
+      "book_name": "Design Patterns",
+      "author": "Lori Hunter",
+      "genre": "Political Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0006",
+      "book_name": "Code Complete",
+      "author": "Jeremy Cooper",
+      "genre": "Music",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0007",
+      "book_name": "Refactoring",
+      "author": "Louis Gutierrez",
+      "genre": "Sociology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0008",
+      "book_name": "Head First Java",
+      "author": "Sean Meyer",
+      "genre": "Literature",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0009",
+      "book_name": "JavaScript: The Good Parts",
+      "author": "Jordan Washington",
+      "genre": "Philosophy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0010",
+      "book_name": "You Don't Know JS",
+      "author": "Lois Shaw",
+      "genre": "Physics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0011",
+      "book_name": "Eloquent JavaScript",
+      "author": "Paul Anderson",
+      "genre": "Electrical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0012",
+      "book_name": "Python Crash Course",
+      "author": "Angela Pierce",
+      "genre": "Astronomy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0013",
+      "book_name": "Automate the Boring Stuff",
+      "author": "William West",
+      "genre": "Engineering",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0014",
+      "book_name": "Fluent Python",
+      "author": "Jean Schmidt",
+      "genre": "Data Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0015",
+      "book_name": "Learning Python",
+      "author": "Kevin Martin",
+      "genre": "Blockchain",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0016",
+      "book_name": "C Programming Language",
+      "author": "Tyler Wagner",
+      "genre": "Computer Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0017",
+      "book_name": "C++ Primer",
+      "author": "Jason Powell",
+      "genre": "Biology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0018",
+      "book_name": "Effective C++",
+      "author": "Ruby Hill",
+      "genre": "Astronomy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0019",
+      "book_name": "The C Programming Language",
+      "author": "Melissa Collins",
+      "genre": "Environmental Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0020",
+      "book_name": "Operating System Concepts",
+      "author": "Helen Bradley",
+      "genre": "Bioinformatics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0021",
+      "book_name": "Modern Operating Systems",
+      "author": "Diana Anderson",
+      "genre": "Sociology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0022",
+      "book_name": "Computer Networks",
+      "author": "Dylan Allen",
+      "genre": "IoT",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0023",
+      "book_name": "TCP/IP Illustrated",
+      "author": "Raymond Daniels",
+      "genre": "Journalism",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0024",
+      "book_name": "Network Security Essentials",
+      "author": "Rachel Young",
+      "genre": "History",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0025",
+      "book_name": "Cryptography and Network Security",
+      "author": "Johnny Rose",
+      "genre": "Geology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0026",
+      "book_name": "Introduction to the Theory of Computation",
+      "author": "Juan Smith",
+      "genre": "Mechanical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0027",
+      "book_name": "Compiler Design",
+      "author": "Maria Mills",
+      "genre": "Geology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0028",
+      "book_name": "Database System Concepts",
+      "author": "Martha Santos",
+      "genre": "Philosophy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0029",
+      "book_name": "Database Management Systems",
+      "author": "Kelly Williams",
+      "genre": "Philosophy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0030",
+      "book_name": "SQL Cookbook",
+      "author": "Frances Scott",
+      "genre": "Medicine",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0031",
+      "book_name": "MongoDB: The Definitive Guide",
+      "author": "Arthur Tucker",
+      "genre": "Music",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0032",
+      "book_name": "Redis in Action",
+      "author": "Henry Snyder",
+      "genre": "AI/ML",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0033",
+      "book_name": "Machine Learning",
+      "author": "Louis Butler",
+      "genre": "Web Development",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0034",
+      "book_name": "Deep Learning",
+      "author": "Rebecca Torres",
+      "genre": "Cloud Computing",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0035",
+      "book_name": "Pattern Recognition and Machine Learning",
+      "author": "Michelle Gomez",
+      "genre": "Sports Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0036",
+      "book_name": "Hands-On Machine Learning",
+      "author": "Sandra Woods",
+      "genre": "Web Development",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0037",
+      "book_name": "Artificial Intelligence: A Modern Approach",
+      "author": "Evelyn Ford",
+      "genre": "Mechanical",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0038",
+      "book_name": "Reinforcement Learning",
+      "author": "William Soto",
+      "genre": "Bioinformatics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0039",
+      "book_name": "Natural Language Processing",
+      "author": "Russell Kelly",
+      "genre": "Cybersecurity",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0040",
+      "book_name": "Computer Vision: Algorithms and Applications",
+      "author": "Ryan Jimenez",
+      "genre": "Database",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0041",
+      "book_name": "Digital Image Processing",
+      "author": "Jacob Washington",
+      "genre": "Quantum Computing",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0042",
+      "book_name": "Computer Graphics",
+      "author": "Denise Henry",
+      "genre": "Sports Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0043",
+      "book_name": "Game Development Patterns",
+      "author": "Joshua Anderson",
+      "genre": "Sports Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0044",
+      "book_name": "Unity in Action",
+      "author": "Angela Porter",
+      "genre": "History",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0045",
+      "book_name": "Unreal Engine 4",
+      "author": "Joshua Hernandez",
+      "genre": "Anthropology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0046",
+      "book_name": "Web Development with Node.js",
+      "author": "Russell Freeman",
+      "genre": "Biology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0047",
+      "book_name": "Full Stack React",
+      "author": "Stephanie Walker",
+      "genre": "Geology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0048",
+      "book_name": "Vue.js in Action",
+      "author": "George Wagner",
+      "genre": "Civil",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0049",
+      "book_name": "Angular Up and Running",
+      "author": "Juan Nelson",
+      "genre": "Web Development",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0050",
+      "book_name": "Django for Beginners",
+      "author": "Nicholas Daniels",
+      "genre": "Physics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0051",
+      "book_name": "Flask Web Development",
+      "author": "Paula Boyd",
+      "genre": "Electronics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0052",
+      "book_name": "Spring in Action",
+      "author": "Frances Chavez",
+      "genre": "Geology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0053",
+      "book_name": "Ruby on Rails Tutorial",
+      "author": "Ruth Simpson",
+      "genre": "Linguistics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0054",
+      "book_name": "Laravel: Up and Running",
+      "author": "David Lee",
+      "genre": "Robotics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0055",
+      "book_name": "Docker Deep Dive",
+      "author": "Zachary Harris",
+      "genre": "Design",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0056",
+      "book_name": "Kubernetes in Action",
+      "author": "Bryan White",
+      "genre": "Astronomy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0057",
+      "book_name": "AWS Certified Solutions Architect",
+      "author": "Lois Graham",
+      "genre": "Bioinformatics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0058",
+      "book_name": "Azure Fundamentals",
+      "author": "Juan Marshall",
+      "genre": "Political Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0059",
+      "book_name": "Google Cloud Platform",
+      "author": "Eugene Hansen",
+      "genre": "Blockchain",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0060",
+      "book_name": "Terraform: Up and Running",
+      "author": "Beverly Clark",
+      "genre": "Statistics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0061",
+      "book_name": "Ansible for DevOps",
+      "author": "Sandra Henry",
+      "genre": "Biology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0062",
+      "book_name": "Jenkins: The Definitive Guide",
+      "author": "Sara Young",
+      "genre": "Bioinformatics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0063",
+      "book_name": "Git Pro",
+      "author": "Stephanie Stephens",
+      "genre": "IoT",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0064",
+      "book_name": "GitHub Actions",
+      "author": "Ruth Bailey",
+      "genre": "Cybersecurity",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0065",
+      "book_name": "CI/CD with GitLab",
+      "author": "Logan Bailey",
+      "genre": "Robotics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0066",
+      "book_name": "Microservices Patterns",
+      "author": "Mildred Peters",
+      "genre": "Cybersecurity",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0067",
+      "book_name": "Building Microservices",
+      "author": "Ruby Taylor",
+      "genre": "Astronomy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0068",
+      "book_name": "Domain-Driven Design",
+      "author": "Judith Fisher",
+      "genre": "Data Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0069",
+      "book_name": "Clean Architecture",
+      "author": "Angela Guzman",
+      "genre": "Political Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0070",
+      "book_name": "The Software Craftsman",
+      "author": "Austin Alvarez",
+      "genre": "Culinary Arts",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0071",
+      "book_name": "Extreme Programming",
+      "author": "Dylan Hunt",
+      "genre": "Management",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0072",
+      "book_name": "Agile Software Development",
+      "author": "Christina White",
+      "genre": "Blockchain",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0073",
+      "book_name": "Scrum: The Art of Doing",
+      "author": "Jesse Henderson",
+      "genre": "Political Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0074",
+      "book_name": "Kanban",
+      "author": "Amy Black",
+      "genre": "History",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0075",
+      "book_name": "Lean Software Development",
+      "author": "John Ortiz",
+      "genre": "Fashion",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0076",
+      "book_name": "The Phoenix Project",
+      "author": "Sarah Nelson",
+      "genre": "Web Development",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0077",
+      "book_name": "The DevOps Handbook",
+      "author": "Shirley Alvarado",
+      "genre": "Film Studies",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0078",
+      "book_name": "Site Reliability Engineering",
+      "author": "Wanda Jackson",
+      "genre": "Culinary Arts",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0079",
+      "book_name": "Chaos Engineering",
+      "author": "Alan Arnold",
+      "genre": "Geology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0080",
+      "book_name": "Infrastructure as Code",
+      "author": "Michael Mendoza",
+      "genre": "Environmental Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0081",
+      "book_name": "Cloud Native Patterns",
+      "author": "Jessica White",
+      "genre": "Web Development",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0082",
+      "book_name": "Serverless Architecture",
+      "author": "Charles Carroll",
+      "genre": "Environmental Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0083",
+      "book_name": "Event-Driven Architecture",
+      "author": "Karen Peters",
+      "genre": "Fashion",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0084",
+      "book_name": "CQRS and Event Sourcing",
+      "author": "Wanda Johnston",
+      "genre": "Environmental Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0085",
+      "book_name": "Reactive Programming",
+      "author": "Justin Gardner",
+      "genre": "Nutrition",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0086",
+      "book_name": "Functional Programming in Scala",
+      "author": "Edward Alvarez",
+      "genre": "Electrical",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0087",
+      "book_name": "Haskell Programming",
+      "author": "Margaret Rose",
+      "genre": "Data Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0088",
+      "book_name": "Rust Programming",
+      "author": "Dennis Scott",
+      "genre": "Literature",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0089",
+      "book_name": "Go in Action",
+      "author": "Mildred Henry",
+      "genre": "Database",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0090",
+      "book_name": "Elixir in Action",
+      "author": "Mark Perry",
+      "genre": "Electrical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0091",
+      "book_name": "Clojure for the Brave",
+      "author": "Stephen Ortiz",
+      "genre": "Quantum Computing",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0092",
+      "book_name": "Programming Erlang",
+      "author": "Rebecca Cox",
+      "genre": "Robotics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0093",
+      "book_name": "Erlang and OTP",
+      "author": "John Freeman",
+      "genre": "Blockchain",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0094",
+      "book_name": "Phoenix Web Development",
+      "author": "Pamela Burns",
+      "genre": "Computer Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0095",
+      "book_name": "Crystal Programming",
+      "author": "Gabriel Griffin",
+      "genre": "Film Studies",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0096",
+      "book_name": "Dart Programming",
+      "author": "Ashley Hicks",
+      "genre": "Theater",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0097",
+      "book_name": "Flutter in Action",
+      "author": "Scott Elliott",
+      "genre": "Sports Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0098",
+      "book_name": "Swift Programming",
+      "author": "Elizabeth Clark",
+      "genre": "Astronomy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0099",
+      "book_name": "iOS Development",
+      "author": "Susan Castillo",
+      "genre": "Biology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0100",
+      "book_name": "Android Development",
+      "author": "Jacqueline Torres",
+      "genre": "Data Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0101",
+      "book_name": "Kotlin in Action",
+      "author": "Henry Munoz",
+      "genre": "Journalism",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0102",
+      "book_name": "Java Concurrency in Practice",
+      "author": "Elizabeth Mendoza",
+      "genre": "Culinary Arts",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0103",
+      "book_name": "Effective Java",
+      "author": "Cynthia Ortiz",
+      "genre": "Political Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0104",
+      "book_name": "Java Performance",
+      "author": "Edward Hicks",
+      "genre": "Computer Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0105",
+      "book_name": "Spring Boot in Action",
+      "author": "Kathleen Ramirez",
+      "genre": "Sports Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0106",
+      "book_name": "Spring Microservices",
+      "author": "Katherine Lane",
+      "genre": "Management",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0107",
+      "book_name": "Hibernate Tips",
+      "author": "Dylan Roberts",
+      "genre": "AI/ML",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0108",
+      "book_name": "JPA and Hibernate",
+      "author": "Judith Crawford",
+      "genre": "Networking",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0109",
+      "book_name": "ASP.NET Core in Action",
+      "author": "Diana Stephens",
+      "genre": "Political Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0110",
+      "book_name": ".NET Core in Action",
+      "author": "Paula Aguilar",
+      "genre": "Blockchain",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0111",
+      "book_name": "C# in Depth",
+      "author": "Kathleen Perry",
+      "genre": "Fashion",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0112",
+      "book_name": "Effective C#",
+      "author": "Kimberly Hernandez",
+      "genre": "Cloud Computing",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0113",
+      "book_name": "F# Programming",
+      "author": "Randy Barnes",
+      "genre": "Cybersecurity",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0114",
+      "book_name": "PowerShell in Depth",
+      "author": "Lisa Allen",
+      "genre": "Economics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0115",
+      "book_name": "Bash Cookbook",
+      "author": "Zachary King",
+      "genre": "Journalism",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0116",
+      "book_name": "Linux Command Line",
+      "author": "Julie Jimenez",
+      "genre": "Philosophy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0117",
+      "book_name": "Unix and Linux System Administration",
+      "author": "Roger Turner",
+      "genre": "Quantum Computing",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0118",
+      "book_name": "Windows Internals",
+      "author": "Mason Martin",
+      "genre": "History",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0119",
+      "book_name": "Windows PowerShell",
+      "author": "David Tucker",
+      "genre": "History",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0120",
+      "book_name": "PowerShell for Sysadmins",
+      "author": "Samuel Knight",
+      "genre": "Civil",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0121",
+      "book_name": "Shell Scripting",
+      "author": "Johnny Wallace",
+      "genre": "Law",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0122",
+      "book_name": "Regex Cookbook",
+      "author": "Ruby Johnston",
+      "genre": "Statistics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0123",
+      "book_name": "Sed and Awk",
+      "author": "Bruce Ellis",
+      "genre": "Mathematics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0124",
+      "book_name": "Vim and Vi Tips",
+      "author": "Philip Woods",
+      "genre": "Networking",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0125",
+      "book_name": "Emacs Manual",
+      "author": "Scott Sanchez",
+      "genre": "Mobile Development",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0126",
+      "book_name": "Nano Editor Guide",
+      "author": "Marilyn Snyder",
+      "genre": "Psychology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0127",
+      "book_name": "Git Internals",
+      "author": "Phyllis Perez",
+      "genre": "Database",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0128",
+      "book_name": "Git Workflows",
+      "author": "Gabriel Daniels",
+      "genre": "Quantum Computing",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0129",
+      "book_name": "Git Branching Strategies",
+      "author": "Kevin Cox",
+      "genre": "IoT",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0130",
+      "book_name": "Git Merge Strategies",
+      "author": "Juan Harrison",
+      "genre": "Engineering",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0131",
+      "book_name": "Subversion Version Control",
+      "author": "Keith Patterson",
+      "genre": "Physics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0132",
+      "book_name": "Mercurial Guide",
+      "author": "Bonnie Myers",
+      "genre": "Cloud Computing",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0133",
+      "book_name": "Perforce Handbook",
+      "author": "Jane Johnston",
+      "genre": "Sports Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0134",
+      "book_name": "CVS Manual",
+      "author": "Gabriel Johnson",
+      "genre": "Data Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0135",
+      "book_name": "Software Engineering",
+      "author": "Jane Fernandez",
+      "genre": "Art",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0136",
+      "book_name": "Software Architecture",
+      "author": "Betty Hansen",
+      "genre": "Linguistics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0137",
+      "book_name": "Software Design",
+      "author": "Gloria Gray",
+      "genre": "Web Development",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0138",
+      "book_name": "Software Testing",
+      "author": "Dennis Murphy",
+      "genre": "Psychology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0139",
+      "book_name": "Test-Driven Development",
+      "author": "Bobby Sanchez",
+      "genre": "Philosophy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0140",
+      "book_name": "Behavior-Driven Development",
+      "author": "Zachary Wallace",
+      "genre": "Culinary Arts",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0141",
+      "book_name": "Acceptance Test-Driven Development",
+      "author": "Anne Diaz",
+      "genre": "Quantum Computing",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0142",
+      "book_name": "Unit Testing Principles",
+      "author": "David Knight",
+      "genre": "Journalism",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0143",
+      "book_name": "Integration Testing",
+      "author": "Joshua Woods",
+      "genre": "Film Studies",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0144",
+      "book_name": "End-to-End Testing",
+      "author": "Nathan Scott",
+      "genre": "Computer Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0145",
+      "book_name": "Performance Testing",
+      "author": "Jeremy Payne",
+      "genre": "Astronomy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0146",
+      "book_name": "Security Testing",
+      "author": "Jason Murray",
+      "genre": "Architecture",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0147",
+      "book_name": "Penetration Testing",
+      "author": "Theresa Mendoza",
+      "genre": "Political Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0148",
+      "book_name": "Ethical Hacking",
+      "author": "Mary Martin",
+      "genre": "Political Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0149",
+      "book_name": "Web Application Hacking",
+      "author": "Maria Butler",
+      "genre": "Blockchain",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0150",
+      "book_name": "Mobile Application Security",
+      "author": "Thomas Perry",
+      "genre": "Robotics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0151",
+      "book_name": "IoT Security",
+      "author": "Vincent Hall",
+      "genre": "Chemistry",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0152",
+      "book_name": "Cloud Security",
+      "author": "Lisa Chen",
+      "genre": "Geology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0153",
+      "book_name": "Blockchain Security",
+      "author": "Julia Taylor",
+      "genre": "Chemistry",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0154",
+      "book_name": "Smart Contract Security",
+      "author": "Johnny Alvarado",
+      "genre": "Nutrition",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0155",
+      "book_name": "DeFi Security",
+      "author": "Gloria White",
+      "genre": "Music",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0156",
+      "book_name": "NFT Development",
+      "author": "Kelly Ward",
+      "genre": "Medicine",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0157",
+      "book_name": "Web3 Development",
+      "author": "Ruth Guzman",
+      "genre": "AI/ML",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0158",
+      "book_name": "Ethereum Development",
+      "author": "Janice Weaver",
+      "genre": "Computer Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0159",
+      "book_name": "Solidity Programming",
+      "author": "Jeremy Aguilar",
+      "genre": "Architecture",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0160",
+      "book_name": "Truffle Suite",
+      "author": "Bobby King",
+      "genre": "Law",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0161",
+      "book_name": "Hardhat Development",
+      "author": "Logan Henderson",
+      "genre": "Philosophy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0162",
+      "book_name": "IPFS and Filecoin",
+      "author": "Gloria Griffin",
+      "genre": "Nutrition",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0163",
+      "book_name": "Polkadot Development",
+      "author": "Gabriel Aguilar",
+      "genre": "Database",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0164",
+      "book_name": "Cardano Development",
+      "author": "Janet Powell",
+      "genre": "Nanotechnology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0165",
+      "book_name": "Solana Development",
+      "author": "George Myers",
+      "genre": "Blockchain",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0166",
+      "book_name": "Rust Smart Contracts",
+      "author": "Anthony Perry",
+      "genre": "Nutrition",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0167",
+      "book_name": "Zero Knowledge Proofs",
+      "author": "Mildred Fisher",
+      "genre": "Sports Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0168",
+      "book_name": "Cryptographic Protocols",
+      "author": "Rebecca Mills",
+      "genre": "Psychology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0169",
+      "book_name": "Quantum Cryptography",
+      "author": "Rose Chavez",
+      "genre": "Data Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0170",
+      "book_name": "Post-Quantum Cryptography",
+      "author": "Henry Jordan",
+      "genre": "Networking",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0171",
+      "book_name": "Lattice-Based Cryptography",
+      "author": "Justin Cole",
+      "genre": "Architecture",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0172",
+      "book_name": "Homomorphic Encryption",
+      "author": "Julia Barnes",
+      "genre": "IoT",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0173",
+      "book_name": "Differential Privacy",
+      "author": "Cynthia Thompson",
+      "genre": "Nanotechnology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0174",
+      "book_name": "Secure Multi-Party Computation",
+      "author": "Anthony Smith",
+      "genre": "Law",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0175",
+      "book_name": "Trusted Execution Environments",
+      "author": "Judy Brooks",
+      "genre": "Biology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0176",
+      "book_name": "Hardware Security",
+      "author": "Debra Gray",
+      "genre": "Philosophy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0177",
+      "book_name": "Side-Channel Attacks",
+      "author": "Heather Washington",
+      "genre": "Sociology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0178",
+      "book_name": "Fault Injection Attacks",
+      "author": "Jack Ford",
+      "genre": "Theater",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0179",
+      "book_name": "Reverse Engineering",
+      "author": "Martha Tucker",
+      "genre": "Film Studies",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0180",
+      "book_name": "Malware Analysis",
+      "author": "Laura Watson",
+      "genre": "Networking",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0181",
+      "book_name": "Exploit Development",
+      "author": "Matthew Castro",
+      "genre": "Cloud Computing",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0182",
+      "book_name": "Buffer Overflow Attacks",
+      "author": "Amy Perkins",
+      "genre": "Electrical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0183",
+      "book_name": "Format String Attacks",
+      "author": "Jean Bennett",
+      "genre": "Environmental Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0184",
+      "book_name": "Return-Oriented Programming",
+      "author": "Anne Green",
+      "genre": "Biology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0185",
+      "book_name": "Heap Exploitation",
+      "author": "Phyllis Hoffman",
+      "genre": "Civil",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0186",
+      "book_name": "Kernel Exploitation",
+      "author": "Katherine Hansen",
+      "genre": "Nanotechnology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0187",
+      "book_name": "Browser Exploitation",
+      "author": "Donna Mills",
+      "genre": "Bioinformatics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0188",
+      "book_name": "Mobile Exploitation",
+      "author": "Michelle Lewis",
+      "genre": "Statistics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0189",
+      "book_name": "Wireless Security",
+      "author": "Debra Holmes",
+      "genre": "Web Development",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0190",
+      "book_name": "Bluetooth Security",
+      "author": "Jennifer Arnold",
+      "genre": "Engineering",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0191",
+      "book_name": "NFC Security",
+      "author": "Susan Vasquez",
+      "genre": "Economics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0192",
+      "book_name": "RFID Security",
+      "author": "Margaret Ellis",
+      "genre": "Psychology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0193",
+      "book_name": "GPS Security",
+      "author": "Gerald Russell",
+      "genre": "Nutrition",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0194",
+      "book_name": "Drone Security",
+      "author": "Daniel Walker",
+      "genre": "Renewable Energy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0195",
+      "book_name": "Autonomous Vehicle Security",
+      "author": "Joe King",
+      "genre": "Law",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0196",
+      "book_name": "Industrial Control Security",
+      "author": "Shirley Robertson",
+      "genre": "Web Development",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0197",
+      "book_name": "SCADA Security",
+      "author": "Gloria Dixon",
+      "genre": "Psychology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0198",
+      "book_name": "ICS Security",
+      "author": "Jeremy Gonzales",
+      "genre": "Mathematics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0199",
+      "book_name": "Medical Device Security",
+      "author": "Martha Castro",
+      "genre": "Renewable Energy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0200",
+      "book_name": "Biometric Security",
+      "author": "Bryan Wood",
+      "genre": "Psychology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0201",
+      "book_name": "Physical Security",
+      "author": "Patricia West",
+      "genre": "Theater",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0202",
+      "book_name": "Social Engineering",
+      "author": "Robert Richardson",
+      "genre": "AI/ML",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0203",
+      "book_name": "OSINT Techniques",
+      "author": "Arthur Gordon",
+      "genre": "History",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0204",
+      "book_name": "Digital Forensics",
+      "author": "James Hunter",
+      "genre": "Music",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0205",
+      "book_name": "Incident Response",
+      "author": "Evelyn Owens",
+      "genre": "AI/ML",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0206",
+      "book_name": "Threat Intelligence",
+      "author": "Mark Berry",
+      "genre": "Chemistry",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0207",
+      "book_name": "SIEM Implementation",
+      "author": "Martha Ray",
+      "genre": "Medicine",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0208",
+      "book_name": "SOC Operations",
+      "author": "Ralph Sullivan",
+      "genre": "Sociology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0209",
+      "book_name": "Purple Teaming",
+      "author": "Michael Roberts",
+      "genre": "Quantum Computing",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0210",
+      "book_name": "Red Teaming",
+      "author": "Jessica Hicks",
+      "genre": "Geology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0211",
+      "book_name": "Blue Teaming",
+      "author": "Frank Price",
+      "genre": "Sports Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0212",
+      "book_name": "Cyber Range",
+      "author": "Evelyn Arnold",
+      "genre": "Computer Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0213",
+      "book_name": "Capture The Flag",
+      "author": "Jordan Long",
+      "genre": "Networking",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0214",
+      "book_name": "Bug Bounty Hunting",
+      "author": "Andrew Wright",
+      "genre": "Music",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0215",
+      "book_name": "Responsible Disclosure",
+      "author": "Scott Patterson",
+      "genre": "Design",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0216",
+      "book_name": "CVE Analysis",
+      "author": "Mark Holmes",
+      "genre": "Computer Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0217",
+      "book_name": "Vulnerability Management",
+      "author": "Marilyn Martin",
+      "genre": "Civil",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0218",
+      "book_name": "Patch Management",
+      "author": "Daniel Palmer",
+      "genre": "Electrical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0219",
+      "book_name": "Configuration Management",
+      "author": "Donald Shaw",
+      "genre": "Anthropology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0220",
+      "book_name": "Asset Management",
+      "author": "Dylan Perkins",
+      "genre": "Art",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0221",
+      "book_name": "Risk Management",
+      "author": "Christina Shaw",
+      "genre": "Architecture",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0222",
+      "book_name": "Compliance Management",
+      "author": "Julia Hunt",
+      "genre": "Astronomy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0223",
+      "book_name": "Audit Management",
+      "author": "Barbara Ferguson",
+      "genre": "Political Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0224",
+      "book_name": "Governance Frameworks",
+      "author": "Marie Kim",
+      "genre": "Networking",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0225",
+      "book_name": "NIST Cybersecurity Framework",
+      "author": "Catherine Ramirez",
+      "genre": "Civil",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0226",
+      "book_name": "ISO 27001",
+      "author": "Tyler Cunningham",
+      "genre": "Data Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0227",
+      "book_name": "SOC 2",
+      "author": "Tammy Riley",
+      "genre": "Mechanical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0228",
+      "book_name": "PCI DSS",
+      "author": "Ashley Boyd",
+      "genre": "History",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0229",
+      "book_name": "HIPAA Security",
+      "author": "Kathy Tran",
+      "genre": "Blockchain",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0230",
+      "book_name": "GDPR Compliance",
+      "author": "Deborah Santos",
+      "genre": "Nutrition",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0231",
+      "book_name": "CCPA Compliance",
+      "author": "Jordan Alvarez",
+      "genre": "Theater",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0232",
+      "book_name": "Data Privacy Engineering",
+      "author": "Beverly Olson",
+      "genre": "Civil",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0233",
+      "book_name": "Privacy by Design",
+      "author": "Kelly Smith",
+      "genre": "Electronics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0234",
+      "book_name": "Data Protection Impact Assessment",
+      "author": "Donna Warren",
+      "genre": "Database",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0235",
+      "book_name": "Privacy Enhancing Technologies",
+      "author": "Terry Mason",
+      "genre": "Geology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0236",
+      "book_name": "Anonymization Techniques",
+      "author": "Mark Delgado",
+      "genre": "Journalism",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0237",
+      "book_name": "Pseudonymization Techniques",
+      "author": "Phyllis Sanchez",
+      "genre": "Architecture",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0238",
+      "book_name": "Data Masking",
+      "author": "Kathy Green",
+      "genre": "Bioinformatics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0239",
+      "book_name": "Tokenization",
+      "author": "Mildred Ward",
+      "genre": "Statistics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0240",
+      "book_name": "Encryption Key Management",
+      "author": "Jacob Gordon",
+      "genre": "Mechanical",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0241",
+      "book_name": "PKI Infrastructure",
+      "author": "Wanda Vasquez",
+      "genre": "Culinary Arts",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0242",
+      "book_name": "Certificate Management",
+      "author": "Zachary Webb",
+      "genre": "Bioinformatics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0243",
+      "book_name": "SSL/TLS Implementation",
+      "author": "Heather Fisher",
+      "genre": "Architecture",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0244",
+      "book_name": "HTTPS Everywhere",
+      "author": "Patricia Thompson",
+      "genre": "Philosophy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0245",
+      "book_name": "DNS Security",
+      "author": "Kathy Lane",
+      "genre": "Sociology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0246",
+      "book_name": "DNSSEC",
+      "author": "Paul Gomez",
+      "genre": "Fashion",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0247",
+      "book_name": "DANE",
+      "author": "Brenda Foster",
+      "genre": "Database",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0248",
+      "book_name": "Certificate Transparency",
+      "author": "Deborah Hawkins",
+      "genre": "Music",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0249",
+      "book_name": "HSTS",
+      "author": "Peter Payne",
+      "genre": "Physics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0250",
+      "book_name": "CSP",
+      "author": "Sara Brooks",
+      "genre": "Fashion",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0251",
+      "book_name": "SRI",
+      "author": "Jeremy Rogers",
+      "genre": "Statistics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0252",
+      "book_name": "Feature Policy",
+      "author": "Paul Howard",
+      "genre": "IoT",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0253",
+      "book_name": "Permissions Policy",
+      "author": "Sandra Coleman",
+      "genre": "Linguistics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0254",
+      "book_name": "Referrer Policy",
+      "author": "Janet Lopez",
+      "genre": "Design",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0255",
+      "book_name": "COOP",
+      "author": "Melissa Foster",
+      "genre": "Biology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0256",
+      "book_name": "COEP",
+      "author": "George Garcia",
+      "genre": "Medicine",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0257",
+      "book_name": "CORP",
+      "author": "Nicole Kennedy",
+      "genre": "Bioinformatics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0258",
+      "book_name": "X-Frame-Options",
+      "author": "Amy Fernandez",
+      "genre": "Culinary Arts",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0259",
+      "book_name": "XSS Protection",
+      "author": "Jean Ward",
+      "genre": "Journalism",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0260",
+      "book_name": "Content Security",
+      "author": "Gary Wells",
+      "genre": "Astronomy",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0261",
+      "book_name": "Web Authentication",
+      "author": "Jean Gray",
+      "genre": "Mobile Development",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0262",
+      "book_name": "WebAuthn",
+      "author": "Katherine Crawford",
+      "genre": "Theater",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0263",
+      "book_name": "FIDO2",
+      "author": "Randy King",
+      "genre": "Web Development",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0264",
+      "book_name": "Passkeys",
+      "author": "Justin Rose",
+      "genre": "Music",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0265",
+      "book_name": "Biometric Authentication",
+      "author": "Diana Powell",
+      "genre": "Economics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0266",
+      "book_name": "Multi-Factor Authentication",
+      "author": "Noah Reynolds",
+      "genre": "Electrical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0267",
+      "book_name": "Passwordless Authentication",
+      "author": "Alexander Mendoza",
+      "genre": "Database",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0268",
+      "book_name": "Zero Trust Architecture",
+      "author": "Steven Cruz",
+      "genre": "Data Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0269",
+      "book_name": "BeyondCorp",
+      "author": "Robert Grant",
+      "genre": "Geology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0270",
+      "book_name": "SASE",
+      "author": "Jason Salazar",
+      "genre": "Computer Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0271",
+      "book_name": "SSE",
+      "author": "Pamela Turner",
+      "genre": "Nutrition",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0272",
+      "book_name": "CASB",
+      "author": "Michelle Pierce",
+      "genre": "Economics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0273",
+      "book_name": "DLP",
+      "author": "Margaret Anderson",
+      "genre": "Culinary Arts",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0274",
+      "book_name": "SWG",
+      "author": "Cheryl Carter",
+      "genre": "Environmental Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0275",
+      "book_name": "ZTNA",
+      "author": "Dorothy Spencer",
+      "genre": "Data Science",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0276",
+      "book_name": "SDP",
+      "author": "Alexander Knight",
+      "genre": "Astronomy",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0277",
+      "book_name": "Microsegmentation",
+      "author": "Charles Barnes",
+      "genre": "Design",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0278",
+      "book_name": "Network Access Control",
+      "author": "Marie Powell",
+      "genre": "Data Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0279",
+      "book_name": "802.1X",
+      "author": "Elijah Warren",
+      "genre": "Psychology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0280",
+      "book_name": "RADIUS",
+      "author": "Lisa Ray",
+      "genre": "Architecture",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0281",
+      "book_name": "TACACS+",
+      "author": "Teresa Brown",
+      "genre": "Computer Science",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0282",
+      "book_name": "LDAP",
+      "author": "Bonnie Arnold",
+      "genre": "Cybersecurity",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0283",
+      "book_name": "Active Directory",
+      "author": "Jennifer Nguyen",
+      "genre": "Quantum Computing",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0284",
+      "book_name": "Azure AD",
+      "author": "Alexander Peterson",
+      "genre": "Electrical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0285",
+      "book_name": "Okta",
+      "author": "Helen Torres",
+      "genre": "Physics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0286",
+      "book_name": "Auth0",
+      "author": "Theresa Stewart",
+      "genre": "Statistics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0287",
+      "book_name": "Keycloak",
+      "author": "Rachel Roberts",
+      "genre": "Robotics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0288",
+      "book_name": "Identity Management",
+      "author": "Jacob Hernandez",
+      "genre": "Electrical",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0289",
+      "book_name": "Access Management",
+      "author": "Justin Green",
+      "genre": "Statistics",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0290",
+      "book_name": "Privilege Management",
+      "author": "Joan Ramirez",
+      "genre": "Art",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0291",
+      "book_name": "PAM",
+      "author": "Terry Munoz",
+      "genre": "Nanotechnology",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0292",
+      "book_name": "Session Management",
+      "author": "Pamela Payne",
+      "genre": "Nanotechnology",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0293",
+      "book_name": "Token Management",
+      "author": "Richard Ellis",
+      "genre": "Film Studies",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0294",
+      "book_name": "OAuth 2.0",
+      "author": "Alice Daniels",
+      "genre": "Economics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0295",
+      "book_name": "OpenID Connect",
+      "author": "Brandon Campbell",
+      "genre": "Journalism",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0296",
+      "book_name": "SAML",
+      "author": "Dorothy Peterson",
+      "genre": "Fashion",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0297",
+      "book_name": "JWT Security",
+      "author": "Mary Morris",
+      "genre": "Networking",
+      "availability": "Issued"
+    },
+    {
+      "book_id": "B0298",
+      "book_name": "API Security",
+      "author": "Harold Simpson",
+      "genre": "Music",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0299",
+      "book_name": "GraphQL Security",
+      "author": "Diana Black",
+      "genre": "Electronics",
+      "availability": "Available"
+    },
+    {
+      "book_id": "B0300",
+      "book_name": "REST API Security",
+      "author": "Roy Coleman",
+      "genre": "Nanotechnology",
+      "availability": "Issued"
+    }
+  ],
+  "students": [
+    {
+      "roll_number": "ELE001",
+      "student_name": "Sanjana Damecha",
+      "department": "Electronics",
+      "year": "2nd Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "ELE002",
+      "student_name": "Jeevak Khade",
+      "department": "Electrical",
+      "year": "1st Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "COM003",
+      "student_name": "Prarthana Kolhapure",
+      "department": "Computer Science",
+      "year": "2nd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "INF004",
+      "student_name": "Rahul Sharma",
+      "department": "Information Technology",
+      "year": "3rd Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "CIV005",
+      "student_name": "Priya Patel",
+      "department": "Civil",
+      "year": "4th Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "INF006",
+      "student_name": "Amit Kumar",
+      "department": "Information Technology",
+      "year": "1st Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "ELE007",
+      "student_name": "Sneha Gupta",
+      "department": "Electrical",
+      "year": "3rd Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "COM008",
+      "student_name": "Vikram Singh",
+      "department": "Computer Science",
+      "year": "3rd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "MEC009",
+      "student_name": "Neha Desai",
+      "department": "Mechanical",
+      "year": "2nd Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "ELE010",
+      "student_name": "Rajesh Verma",
+      "department": "Electronics",
+      "year": "4th Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "COM011",
+      "student_name": "Anjali Mehta",
+      "department": "Computer Science",
+      "year": "3rd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "INF012",
+      "student_name": "Karan Joshi",
+      "department": "Information Technology",
+      "year": "3rd Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "INF013",
+      "student_name": "Pooja Shah",
+      "department": "Information Technology",
+      "year": "4th Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "ELE014",
+      "student_name": "Arun Nair",
+      "department": "Electrical",
+      "year": "3rd Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "COM015",
+      "student_name": "Divya Rao",
+      "department": "Computer Science",
+      "year": "1st Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "MEC016",
+      "student_name": "Manish Tiwari",
+      "department": "Mechanical",
+      "year": "1st Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "COM017",
+      "student_name": "Kavita Sharma",
+      "department": "Computer Science",
+      "year": "2nd Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "INF018",
+      "student_name": "Rohit Malhotra",
+      "department": "Information Technology",
+      "year": "3rd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "COM019",
+      "student_name": "Sonia Kapoor",
+      "department": "Computer Science",
+      "year": "4th Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "ELE020",
+      "student_name": "Deepak Bansal",
+      "department": "Electronics",
+      "year": "3rd Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "CIV021",
+      "student_name": "Meera Iyer",
+      "department": "Civil",
+      "year": "4th Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "INF022",
+      "student_name": "Nitin Reddy",
+      "department": "Information Technology",
+      "year": "2nd Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "ELE023",
+      "student_name": "Shalini Menon",
+      "department": "Electronics",
+      "year": "3rd Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "ELE024",
+      "student_name": "Gaurav Pillai",
+      "department": "Electronics",
+      "year": "2nd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "CIV025",
+      "student_name": "Ritu Choudhary",
+      "department": "Civil",
+      "year": "4th Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "INF026",
+      "student_name": "Vivek Agarwal",
+      "department": "Information Technology",
+      "year": "1st Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "CIV027",
+      "student_name": "Preeti Saxena",
+      "department": "Civil",
+      "year": "1st Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "INF028",
+      "student_name": "Saurabh Mishra",
+      "department": "Information Technology",
+      "year": "3rd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "ELE029",
+      "student_name": "Nandini Krishnan",
+      "department": "Electronics",
+      "year": "2nd Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "COM030",
+      "student_name": "Abhishek Banerjee",
+      "department": "Computer Science",
+      "year": "1st Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "COM031",
+      "student_name": "Smita Patil",
+      "department": "Computer Science",
+      "year": "3rd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "MEC032",
+      "student_name": "Harsh Vardhan",
+      "department": "Mechanical",
+      "year": "2nd Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "INF033",
+      "student_name": "Ananya Bose",
+      "department": "Information Technology",
+      "year": "3rd Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "ELE034",
+      "student_name": "Siddharth Jain",
+      "department": "Electrical",
+      "year": "2nd Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "ELE035",
+      "student_name": "Trisha Mukherjee",
+      "department": "Electronics",
+      "year": "4th Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "COM036",
+      "student_name": "Aditya Ghosh",
+      "department": "Computer Science",
+      "year": "4th Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "ELE037",
+      "student_name": "Ishaan Chatterjee",
+      "department": "Electronics",
+      "year": "2nd Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "CIV038",
+      "student_name": "Riya Sen",
+      "department": "Civil",
+      "year": "4th Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "MEC039",
+      "student_name": "Kunal Das",
+      "department": "Mechanical",
+      "year": "1st Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "ELE040",
+      "student_name": "Madhuri Nene",
+      "department": "Electrical",
+      "year": "2nd Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "CIV041",
+      "student_name": "Naveen Kulkarni",
+      "department": "Civil",
+      "year": "3rd Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "MEC042",
+      "student_name": "Sakshi Pawar",
+      "department": "Mechanical",
+      "year": "2nd Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "CIV043",
+      "student_name": "Yash Thakur",
+      "department": "Civil",
+      "year": "1st Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "COM044",
+      "student_name": "Tanvi Bhat",
+      "department": "Computer Science",
+      "year": "2nd Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "CIV045",
+      "student_name": "Akash Shetty",
+      "department": "Civil",
+      "year": "2nd Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "ELE046",
+      "student_name": "Diya Fernandes",
+      "department": "Electronics",
+      "year": "3rd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "COM047",
+      "student_name": "Raghav Menon",
+      "department": "Computer Science",
+      "year": "2nd Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "ELE048",
+      "student_name": "Kavya Nambiar",
+      "department": "Electrical",
+      "year": "1st Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "MEC049",
+      "student_name": "Ishan Khanna",
+      "department": "Mechanical",
+      "year": "4th Year",
+      "books_issued": 3
+    },
+    {
+      "roll_number": "ELE050",
+      "student_name": "Anushka Sharma",
+      "department": "Electronics",
+      "year": "4th Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "MEC051",
+      "student_name": "Dev Patel",
+      "department": "Mechanical",
+      "year": "4th Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "MEC052",
+      "student_name": "Zara Khan",
+      "department": "Mechanical",
+      "year": "3rd Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "ELE053",
+      "student_name": "Kabir Singh",
+      "department": "Electrical",
+      "year": "3rd Year",
+      "books_issued": 2
+    },
+    {
+      "roll_number": "MEC054",
+      "student_name": "Aisha Ahmed",
+      "department": "Mechanical",
+      "year": "4th Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "ELE055",
+      "student_name": "Farhan Qureshi",
+      "department": "Electrical",
+      "year": "4th Year",
+      "books_issued": 0
+    },
+    {
+      "roll_number": "MEC056",
+      "student_name": "Nida Parveen",
+      "department": "Mechanical",
+      "year": "3rd Year",
+      "books_issued": 1
+    },
+    {
+      "roll_number": "INF057",
+      "student_name": "Sameer Ali",
+      "department": "Information Technology",
+      "year": "1st Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "MEC058",
+      "student_name": "Hina Rizvi",
+      "department": "Mechanical",
+      "year": "4th Year",
+      "books_issued": 4
+    },
+    {
+      "roll_number": "MEC059",
+      "student_name": "Tariq Mahmood",
+      "department": "Mechanical",
+      "year": "3rd Year",
+      "books_issued": 5
+    },
+    {
+      "roll_number": "CIV060",
+      "student_name": "Sana Malik",
+      "department": "Civil",
+      "year": "2nd Year",
+      "books_issued": 5
+    }
+  ]
+}

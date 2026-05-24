@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library Management System | MIT VISHWAPRAYAG University</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-container">
+            <div class="book-loader">
+                <div class="book">
+                    <div class="page"></div>
+                    <div class="page"></div>
+                    <div class="page"></div>
+                </div>
+            </div>
+            <h2 class="loading-text">Loading Library System...</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <span>SmartLibrary</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#search" class="nav-link">Search</a></li>
+                <li><a href="#records" class="nav-link">Records</a></li>
+                <li><a href="#statistics" class="nav-link">Statistics</a></li>
+                <li><a href="#workflow" class="nav-link">Workflow</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="floating-books">
+                <i class="fas fa-book"></i>
+                <i class="fas fa-book-open"></i>
+                <i class="fas fa-graduation-cap"></i>
+                <i class="fas fa-university"></i>
+                <i class="fas fa-laptop-code"></i>
+                <i class="fas fa-database"></i>
+                <i class="fas fa-server"></i>
+                <i class="fas fa-code"></i>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-university"></i>
+                <span>MIT VISHWAPRAYAG University</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Smart Library</span>
+                <span class="gradient-text-2">Management System</span>
+            </h1>
+            <p class="hero-subtitle">
+                A cutting-edge C-based library management solution featuring dynamic record handling, 
+                intelligent search capabilities, and seamless book issuance operations with real-time availability tracking.
+            </p>
+            <div class="hero-buttons">
+                <a href="#search" class="btn btn-primary">
+                    <i class="fas fa-search"></i>
+                    Explore System
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <i class="fas fa-info-circle"></i>
+                    Learn More
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="300">0</span>
+                    <span class="stat-label">Books</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="60">0</span>
+                    <span class="stat-label">Students</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">Genres</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">About Project</span>
+                <h2 class="section-title">Built with Precision in C</h2>
+                <p class="section-subtitle">A robust library management system leveraging core C programming concepts</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass">
+                    <div class="about-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Arrays</h3>
+                    <p>Efficient data storage and retrieval using array-based structures for managing book and student records with optimal memory utilization.</p>
+                </div>
+                <div class="about-card glass">
+                    <div class="about-icon">
+                        <i class="fas fa-cubes"></i>
+                    </div>
+                    <h3>Structures</h3>
+                    <p>Custom data structures designed to represent complex entities like books, students, and transactions with organized field mapping.</p>
+                </div>
+                <div class="about-card glass">
+                    <div class="about-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>File Handling</h3>
+                    <p>Persistent data storage using file I/O operations ensuring data integrity and recovery across multiple system sessions.</p>
+                </div>
+                <div class="about-card glass">
+                    <div class="about-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Record Management</h3>
+                    <p>Complete CRUD operations for managing library records with validation, sorting, and search functionalities.</p>
+                </div>
+            </div>
+            <div class="about-features">
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Book issuing with automatic availability updates</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Book return processing with fine calculation</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Student record management with issue tracking</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Genre-wise categorization and filtering</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Real-time availability status tracking</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Maximum issue limit enforcement per student</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Features</span>
+                <h2 class="section-title">Powerful Capabilities</h2>
+                <p class="section-subtitle">Comprehensive features designed for modern library management</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Book Search</h3>
+                    <p>Instant search across book names, authors, and genres with real-time filtering and smart suggestions.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Issue/Return System</h3>
+                    <p>Streamlined book issuance and return operations with automatic record updates and due date tracking.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Student Management</h3>
+                    <p>Complete student profile management with issue history, department tracking, and year-wise organization.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                    <h3>Genre Filtering</h3>
+                    <p>Advanced categorization across 50+ genres enabling precise book discovery and organization.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Availability Tracking</h3>
+                    <p>Real-time status monitoring showing available, issued, and reserved books at a glance.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-hdd"></i>
+                    </div>
+                    <h3>File Handling</h3>
+                    <p>Persistent storage using file operations ensuring data survives between program executions.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Data Security</h3>
+                    <p>Robust validation and error handling preventing data corruption and unauthorized access.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Due Date Monitoring</h3>
+                    <p>Automated due date calculation with overdue notifications and fine computation capabilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section id="search" class="search-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Search Books</span>
+                <h2 class="section-title">Find Your Book</h2>
+                <p class="section-subtitle">Search across 300+ books by name, author, or genre</p>
+            </div>
+            <div class="search-container glass">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="bookSearchInput" placeholder="Search by book name, author, or genre...">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="search-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="Computer Science">Computer Science</button>
+                    <button class="filter-btn" data-filter="Mathematics">Mathematics</button>
+                    <button class="filter-btn" data-filter="Physics">Physics</button>
+                    <button class="filter-btn" data-filter="Engineering">Engineering</button>
+                    <button class="filter-btn" data-filter="Literature">Literature</button>
+                    <button class="filter-btn" data-filter="AI/ML">AI/ML</button>
+                    <button class="filter-btn" data-filter="Cybersecurity">Cybersecurity</button>
+                </div>
+            </div>
+            <div class="search-results" id="searchResults">
+                <div class="results-header">
+                    <span id="resultsCount">Showing all books</span>
+                    <div class="view-toggle">
+                        <button class="view-btn active" data-view="grid"><i class="fas fa-th"></i></button>
+                        <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                    </div>
+                </div>
+                <div class="books-grid" id="booksGrid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Records Section -->
+    <section id="records" class="records">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Records</span>
+                <h2 class="section-title">Library Records</h2>
+                <p class="section-subtitle">Complete student and book records with dynamic filtering</p>
+            </div>
+
+            <!-- Tab Navigation -->
+            <div class="records-tabs">
+                <button class="tab-btn active" data-tab="students">
+                    <i class="fas fa-users"></i>
+                    Student Records
+                </button>
+                <button class="tab-btn" data-tab="books">
+                    <i class="fas fa-book"></i>
+                    Book Records
+                </button>
+            </div>
+
+            <!-- Student Records -->
+            <div class="tab-content active" id="studentsTab">
+                <div class="records-search">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="studentSearchInput" placeholder="Search students by name, roll number, or department...">
+                    </div>
+                </div>
+                <div class="table-container glass">
+                    <table class="records-table" id="studentsTable">
+                        <thead>
+                            <tr>
+                                <th>Roll Number</th>
+                                <th>Student Name</th>
+                                <th>Department</th>
+                                <th>Year</th>
+                                <th>Books Issued</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentsTableBody"></tbody>
+                    </table>
+                </div>
+                <div class="pagination" id="studentsPagination"></div>
+            </div>
+
+            <!-- Book Records -->
+            <div class="tab-content" id="booksTab">
+                <div class="records-search">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="bookRecordSearchInput" placeholder="Search books by name, author, ID, or genre...">
+                    </div>
+                </div>
+                <div class="table-container glass">
+                    <table class="records-table" id="booksTable">
+                        <thead>
+                            <tr>
+                                <th>Book ID</th>
+                                <th>Book Name</th>
+                                <th>Author</th>
+                                <th>Genre</th>
+                                <th>Availability</th>
+                            </tr>
+                        </thead>
+                        <tbody id="booksTableBody"></tbody>
+                    </table>
+                </div>
+                <div class="pagination" id="booksPagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Dashboard -->
+    <section id="statistics" class="statistics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Dashboard</span>
+                <h2 class="section-title">Library Statistics</h2>
+                <p class="section-subtitle">Real-time insights into library operations</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card glass">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="60">0</span>
+                        <span class="stat-label">Total Students</span>
+                    </div>
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="bg" cx="50" cy="50" r="45"></circle>
+                            <circle class="progress" cx="50" cy="50" r="45" stroke-dasharray="283" stroke-dashoffset="283"></circle>
+                        </svg>
+                    </div>
+                </div>
+                <div class="stat-card glass">
+                    <div class="stat-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="300">0</span>
+                        <span class="stat-label">Total Books</span>
+                    </div>
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="bg" cx="50" cy="50" r="45"></circle>
+                            <circle class="progress" cx="50" cy="50" r="45" stroke-dasharray="283" stroke-dashoffset="283"></circle>
+                        </svg>
+                    </div>
+                </div>
+                <div class="stat-card glass">
+                    <div class="stat-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="issuedBooksCount">0</span>
+                        <span class="stat-label">Issued Books</span>
+                    </div>
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="bg" cx="50" cy="50" r="45"></circle>
+                            <circle class="progress" cx="50" cy="50" r="45" stroke-dasharray="283" stroke-dashoffset="283"></circle>
+                        </svg>
+                    </div>
+                </div>
+                <div class="stat-card glass">
+                    <div class="stat-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="availableBooksCount">0</span>
+                        <span class="stat-label">Available Books</span>
+                    </div>
+                    <div class="stat-chart">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="bg" cx="50" cy="50" r="45"></circle>
+                            <circle class="progress" cx="50" cy="50" r="45" stroke-dasharray="283" stroke-dashoffset="283"></circle>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Genre Distribution -->
+            <div class="genre-distribution glass">
+                <h3><i class="fas fa-chart-pie"></i> Genre Distribution</h3>
+                <div class="genre-bars" id="genreBars"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="workflow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Process</span>
+                <h2 class="section-title">Working Flow</h2>
+                <p class="section-subtitle">Step-by-step library management process</p>
+            </div>
+            <div class="workflow-timeline">
+                <div class="timeline-line"></div>
+                <div class="workflow-steps">
+                    <div class="workflow-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content glass">
+                            <div class="step-icon">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <h3>Enter Roll Number</h3>
+                            <p>Student provides their unique roll number for system identification and verification.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content glass">
+                            <div class="step-icon">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <h3>Verify Student</h3>
+                            <p>System validates student credentials and checks issue limit and eligibility status.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content glass">
+                            <div class="step-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3>Select Book</h3>
+                            <p>Student searches and selects desired book from available catalog with genre filtering.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content glass">
+                            <div class="step-icon">
+                                <i class="fas fa-exchange-alt"></i>
+                            </div>
+                            <h3>Issue/Return Operation</h3>
+                            <p>System processes book issue or return transaction with automatic record updates.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">05</div>
+                        <div class="step-content glass">
+                            <div class="step-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h3>Update Records</h3>
+                            <p>All related records are updated including availability status and student issue count.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">06</div>
+                        <div class="step-content glass">
+                            <div class="step-icon">
+                                <i class="fas fa-save"></i>
+                            </div>
+                            <h3>Save Data</h3>
+                            <p>All changes are persisted to files ensuring data integrity across system sessions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Team</span>
+                <h2 class="section-title">Project Team</h2>
+                <p class="section-subtitle">The brilliant minds behind this project</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card glass">
+                    <div class="team-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-inner">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sanjana Damecha</h3>
+                        <span class="team-role">Developer</span>
+                        <p>Computer Science Student at MIT VISHWAPRAYAG University</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card glass">
+                    <div class="team-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-inner">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Jeevak Khade</h3>
+                        <span class="team-role">Developer</span>
+                        <p>Computer Science Student at MIT VISHWAPRAYAG University</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-book-open"></i>
+                        <span>SmartLibrary</span>
+                    </div>
+                    <p>Smart Library Management System - A C Programming Project</p>
+                </div>
+                <div class="footer-info">
+                    <div class="footer-section">
+                        <h4>University</h4>
+                        <p>MIT VISHWAPRAYAG University</p>
+                        <p>Department of Computer Science</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Project</h4>
+                        <p>Library Management System</p>
+                        <p>C Programming Language</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Connect</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smart Library Management System. All rights reserved.</p>
+                <p>MIT VISHWAPRAYAG University | Department of Computer Science</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
